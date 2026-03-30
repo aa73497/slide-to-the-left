@@ -1,3 +1,6 @@
 #include <string>
+using namespace std;
 
-std::string slide();
+void arrayShift(int arr[], int size, int shift);
+
+void printArr(int arr[], int size);
